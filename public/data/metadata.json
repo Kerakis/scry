@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-11-15T08:53:22.966Z",
-  "bulkDataUpdated": "2026-11-14T22:02:04.457+00:00",
+  "lastUpdated": "2026-12-01T18:46:26.055Z",
+  "bulkDataUpdated": "2026-12-01T10:02:05.146+00:00",
   "formatCounts": {
     "Standard": 5460,
     "Pauper": 10987,
-    "Pioneer": 15381,
-    "Modern": 23012,
+    "Pioneer": 15378,
+    "Modern": 23010,
     "Legacy": 32425,
     "Vintage": 32443
   },
   "totalCards": 32461,
-  "fileSize": 15174398
+  "fileSize": 15174352
 }
